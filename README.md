@@ -11,8 +11,11 @@ You can use it to learn:
 ## What this project includes
 
 - DB structure:
-  image.png
-  image.png
+
+<img width="1684" height="813" alt="image" src="https://github.com/user-attachments/assets/a25ced63-a131-454d-ace2-61b9f42aa245" />
+
+<img width="661" height="381" alt="image" src="https://github.com/user-attachments/assets/fe3f2bb7-85f9-4096-8090-32e6319a913c" />
+
 
 - MongoDB connection helpers in `src/lib`
 - API routes for items:
